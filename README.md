@@ -1,29 +1,29 @@
 <div align="center">
 
-# Hi, I'm Vyshnavi Reddy
+# Vyshnavi Reddy
 
-### MSc Data Science & Analytics · Data Analytics · Machine Learning
+### Data Science & Analytics | Data Analytics · Machine Learning
 
-**Maynooth University** · Open to internship and full-time opportunities in **Data Analytics, Data Science, and Data Engineering**
+**Maynooth University, Ireland** · Seeking internship and full-time opportunities in **Data Analytics, Data Science, and Data Engineering**
 
 <br>
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL">
-<img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R">
-<img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau">
+<img src="https://img.shields.io/badge/Python-Data_Analysis-356B8C?style=for-the-badge&logo=python&logoColor=white" alt="Python data analysis">
+<img src="https://img.shields.io/badge/SQL-Querying-168C88?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL querying">
+<img src="https://img.shields.io/badge/R-Analytics-376C9C?style=for-the-badge&logo=r&logoColor=white" alt="R analytics">
+<img src="https://img.shields.io/badge/Tableau-Visualization-B15E4B?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau visualization">
 
 </div>
 
 ---
 
-## About
+## 👋 About
 
-I am a Data Science and Analytics graduate from Maynooth University, with hands-on project work in environmental forecasting, IoT anomaly classification, and applied data analysis. I enjoy working from data preparation and exploration through modelling and reporting, then presenting the findings in a clear, useful way.
+I am a Data Science and Analytics graduate from Maynooth University, with hands-on project work in environmental forecasting, IoT anomaly classification, and applied data analysis. I enjoy working from data preparation and exploration through modelling and reporting, then presenting findings in a clear, useful way.
 
-My current career focus is on **data analyst, data scientist, and data engineering** opportunities.
+**Career focus:** Data Analyst · Data Scientist · Data Engineer
 
-## Featured Projects
+## 📌 Featured Projects
 
 <table>
 <tr>
@@ -33,7 +33,7 @@ My current career focus is on **data analyst, data scientist, and data engineeri
 
 Environmental time-series analysis using half-hourly observations, daily aggregation, exploratory analysis, and a comparison of statistical and machine-learning forecasts.
 
-**Focus:** Python · Time series · Model evaluation
+**Python** · **Time series** · **Model evaluation**
 
 </td>
 <td width="50%" valign="top">
@@ -42,7 +42,7 @@ Environmental time-series analysis using half-hourly observations, daily aggrega
 
 Machine-learning classification of smart-home network activity, exploring Extra Trees and Naive Bayes models for anomaly detection.
 
-**Focus:** Python · scikit-learn · Classification
+**Python** · **scikit-learn** · **Classification**
 
 </td>
 </tr>
@@ -53,42 +53,44 @@ Machine-learning classification of smart-home network activity, exploring Extra 
 
 An R Markdown analysis of transition times and their associations with race outcomes and age groups.
 
-**Focus:** R · Data analysis · Reporting
+**R** · **Data analysis** · **Reporting**
 
 </td>
 <td width="50%" valign="top">
 
 ### [Blockchain Secure Voting](https://github.com/VyshnaviReddyLakkiReddy/Blockchain-secure-voting)
 
-A project exploring the use of blockchain concepts to support voting integrity and transparency.
+A project exploring how blockchain concepts can support voting integrity and transparency.
 
-**Focus:** Blockchain · Secure voting
+**Blockchain** · **Secure voting**
 
 </td>
 </tr>
 </table>
 
-## Skills
+## 🛠️ Skills
 
 | Data and programming | Analysis and modelling | Visualization and reporting |
 |---|---|---|
 | Python · R · SQL · pandas · NumPy | Exploratory analysis · Statistical reasoning · Classification · Forecasting · scikit-learn | Tableau · Matplotlib · Jupyter Notebook · R Markdown |
 
-## Education
+## 🎓 Education
 
 **MSc, Data Science and Analytics**  
-Maynooth University · September 2025 – September 2026
+Maynooth University, Ireland · September 2025 – September 2026
 
-## Certifications
+**BTech, Computer Science and Engineering**  
+St. Martin's Engineering College · Hyderabad, India · December 2021 – May 2025
+
+## 📜 Certifications
 
 - **Deloitte Data Analytics Job Simulation** · Forage · Certificate of Completion, December 2026  
   Practical tasks in data analysis and forensic technology.
 - **Java Certification** · Infosys Springboard
 
-## Community
+## 🤝 Leadership & Community
 
-- Member, **CoHo Club**
-- Python domain, **college coding club**
+**Python Domain Instructor & Member** · CoHo Club, the coding club at St. Martin's Engineering College
 
 ---
 
