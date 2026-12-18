@@ -2,11 +2,11 @@
 
 # Vyshnavi Reddy
 
-### MSc Data Science & Analytics Student | Aspiring Data Analyst
+### Data Science & Analytics | Data Analyst · Data Scientist · Data Engineer
 
-I use data analysis, statistical thinking, and machine learning to investigate practical questions and communicate findings clearly. My project work spans environmental forecasting, IoT anomaly classification, and sports performance analysis.
+MSc graduate with project experience in environmental forecasting, IoT anomaly classification, and data analysis. Interested in turning data into clear findings and practical solutions.
 
-[Projects](#selected-projects) · [Skills](#skills) · [Education](#education) · [Career interests](#career-interests)
+[Projects](#selected-projects) · [Skills](#skills) · [Education](#education) · [Connect](#connect)
 
 </div>
 
@@ -14,36 +14,49 @@ I use data analysis, statistical thinking, and machine learning to investigate p
 
 ## About
 
-I am studying Data Science and Analytics at Maynooth University. I enjoy taking a question from raw data through exploration and analysis to a clear, evidence-based result. I am building practical experience in data preparation, exploratory analysis, predictive modelling, and communicating results through notebooks and reports.
+I completed an MSc in Data Science and Analytics at Maynooth University. My project work has given me experience taking data through preparation, exploration, modelling, and reporting. I value clear communication, thoughtful analysis, and reproducible work.
 
 ## Selected Projects
 
-| Project | What I explored | Tools and methods |
+| Project | Focus | Tools and methods |
 |---|---|---|
-| [**Tharandt Forest NEE Forecasting**](https://github.com/VyshnaviReddyLakkiReddy/tharandt-forest-nee-forecasting) | Analysed half-hourly environmental observations, aggregated daily Net Ecosystem Exchange, and compared forecasting approaches using a time-ordered holdout. | Python · pandas · scikit-learn · LightGBM · time-series analysis |
-| [**IoT Network Anomaly Classification**](https://github.com/VyshnaviReddyLakkiReddy/ARTIFICIAL-INTELLIGENCE-FOR-ANOMALY-CLASSIFICATION-IN-SMART-HOME-SECURITY) | Explored machine-learning classification of smart-home IoT network activity, including Extra Trees and Naive Bayes models. | Python · pandas · NumPy · scikit-learn · Jupyter |
-| [**Ironman Ireland Transition Analysis**](https://github.com/VyshnaviReddyLakkiReddy/ironman-ireland-transition-analysis) | Used R to examine transition times and their associations with race outcomes and age groups; the repository includes an R Markdown report. | R · R Markdown · data analysis · visualization |
-| [**Blockchain Secure Voting**](https://github.com/VyshnaviReddyLakkiReddy/Blockchain-secure-voting) | Developed a project exploring how a blockchain-based voting system can support vote integrity and transparency. | Blockchain · voting systems |
+| [**Tharandt Forest NEE Forecasting**](https://github.com/VyshnaviReddyLakkiReddy/tharandt-forest-nee-forecasting) | Analysed environmental time-series data and compared forecasting approaches using a time-ordered holdout. | Python · pandas · scikit-learn · LightGBM |
+| [**IoT Network Anomaly Classification**](https://github.com/VyshnaviReddyLakkiReddy/ARTIFICIAL-INTELLIGENCE-FOR-ANOMALY-CLASSIFICATION-IN-SMART-HOME-SECURITY) | Explored classification of smart-home IoT network activity using tree-based and probabilistic models. | Python · pandas · NumPy · scikit-learn |
+| [**Ironman Ireland Transition Analysis**](https://github.com/VyshnaviReddyLakkiReddy/ironman-ireland-transition-analysis) | Investigated race transition times and their associations with race outcomes and age groups. | R · R Markdown · data analysis |
+| [**Blockchain Secure Voting**](https://github.com/VyshnaviReddyLakkiReddy/Blockchain-secure-voting) | Explored a blockchain-based approach to voting integrity and transparency. | Blockchain · secure voting |
 
 ## Skills
 
-**Programming and analysis:** Python · R · SQL · pandas · NumPy  
-**Machine learning:** scikit-learn · classification · forecasting  
-**Visualization and reporting:** Tableau · Matplotlib · Jupyter Notebook · R Markdown  
-**Analytical practice:** data cleaning · exploratory analysis · statistical reasoning · communicating findings
+**Languages and data:** Python · R · SQL · pandas · NumPy  
+**Analytics and modelling:** exploratory data analysis · statistical reasoning · classification · forecasting · scikit-learn  
+**Reporting and visualization:** Tableau · Matplotlib · Jupyter Notebook · R Markdown
 
 ## Education
 
-**MSc Data Science and Analytics** · Maynooth University
+**MSc, Data Science and Analytics** · Maynooth University  
+September 2025 – September 2026
+
+## Certification
+
+**Java Certification** · Infosys Springboard
+
+## Community
+
+**CoHo Club** · Member  
+**College Coding Club** · Python domain
 
 ## Career Interests
 
-Seeking early-career opportunities in data analytics and related data-focused roles where I can apply analytical thinking, contribute to practical projects, and continue developing my technical skills.
+Open to internship and full-time opportunities in data analysis, data science, and data engineering.
+
+## Connect
+
+LinkedIn profile coming soon.
 
 ---
 
 <div align="center">
 
-*Each project repository includes further context, materials, and analysis details.*
+*Explore the project repositories for methods, supporting materials, and analysis details.*
 
 </div>
