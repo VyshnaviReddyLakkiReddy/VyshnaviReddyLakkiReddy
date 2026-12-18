@@ -36,9 +36,11 @@ I completed an MSc in Data Science and Analytics at Maynooth University. My proj
 **MSc, Data Science and Analytics** · Maynooth University  
 September 2025 – September 2026
 
-## Certification
+## Certifications
 
-**Java Certification** · Infosys Springboard
+- **Data Analytics Job Simulation** · Deloitte / Forage · Certificate of Completion, December 2026
+  - Completed practical tasks in data analysis and forensic technology.
+- **Java Certification** · Infosys Springboard
 
 ## Community
 
